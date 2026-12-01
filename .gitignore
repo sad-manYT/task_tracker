@@ -16,6 +16,8 @@ htmlcov/
 .ruff_cache/
 .scannerwork/
 zap-work/
+fuzz-work/
+.hypothesis/
 
 # Локальные базы и IDE
 *.db
