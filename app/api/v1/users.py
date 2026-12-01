@@ -43,11 +43,11 @@ def list_users(
     )
 
 
-@router.patch("/{user_id}/role", response_model=UserRead)
+@router.patch("/{user_id:uuid}/role", response_model=UserRead)
 def change_user_role(user_id: uuid.UUID, data: RoleUpdate, admin: AdminUser, db: DbSession) -> User:
     return user_service.set_role(db, admin, user_id, data.role)
 
 
-@router.delete("/{user_id}", status_code=status.HTTP_204_NO_CONTENT)
+@router.delete("/{user_id:uuid}", status_code=status.HTTP_204_NO_CONTENT)
 def deactivate_user(user_id: uuid.UUID, admin: AdminUser, db: DbSession) -> None:
     user_service.deactivate_user(db, admin, user_id)

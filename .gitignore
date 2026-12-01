@@ -28,3 +28,7 @@ fuzz-work/
 #выводы статического тестирования
 hotspots.json
 issues.json
+/.schemathesis/default/cache/entries.jsonl
+/.schemathesis/default/cache/crashes/d0a5037068b2/GET_api_v1_users_me_unsupported_method_9df37099.json
+/.schemathesis/default/cache/crashes/d0a5037068b2/manifest.json
+/.schemathesis/default/cache/manifest.json
