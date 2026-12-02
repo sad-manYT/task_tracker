@@ -7,6 +7,11 @@ __pycache__
 *.pyc
 .pytest_cache
 .ruff_cache
+.hypothesis
+.scannerwork
 htmlcov
 .coverage
-tests
+coverage.xml
+fuzz-work
+zap-work
+*.db
